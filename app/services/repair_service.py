@@ -447,7 +447,7 @@ class RepairService:
             data=None
         )
 
-        if current_user.role.code not in ["Administrator", "Receptionist"]:
+        if current_user.role.code not in ["Administrator", "Manager", "Receptionist"]:
                 return ApiResponse(
                     status=status.HTTP_403_FORBIDDEN,
                     message="No tienes permisos para eliminar un servicio de reparación.",
